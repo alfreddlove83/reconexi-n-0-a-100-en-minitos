@@ -36,18 +36,40 @@ Tesis Doctoral Modelos de Negocios Autosustentables Legales y Fiscalización Web
 
 #NoSeBorraSeRevisaSeActualizaYSeDejaPublicoPorTrazabilidad
 #EcoTecNo #alfreddlove83 #RegilatoryBlack360
-MAPA MENTAL: 🗺️ VERIFICACIÓN DE FORMA DIGITAL 💻 EN PDF 📄 Y CONTROL DEL SISTEMA: ⚙️ 🔗 https://photos.app.goo.gl/rRcainNWxzLfFdWM7 📸
-Captura de Pantalla 🖼️ 🔗: https://photos.app.goo.gl/zneEnyEj5VZZWaF57 📱
-««»»
-Solicitud de Firma Digital ✍️ y Validación de Documentos 📑
-1. Especificaciones de la Firma Digital 🔐
-* Solicito verificar 🧐 que se realice la firma digital ✍️ en formato PDF 📄, considerando 🧠 que mi rúbrica consta únicamente de 3 trazos ✏️.
-* Los documentos 📁 se encuentran almacenados 🗄️ en Almacenamiento OPPO 📱 y Almacenamiento Externo 💾, así como en los repositorios de GitHub 🐙 y GitLab 🦊: https://gitlab.com/Openboy83/Openboy248303.git 🔗.
-2. Requisitos de Verificación 🔍
-SE REQUIERE VERIFICAR QUE: 📋
-* Se inserte mi firma autógrafa ✍️ en una sola exhibición ⏱️ y se aplique en todas las páginas 📄 del documento, asegurando 🔒 que quede verificada y registrada 📝 mediante un código de autenticidad 🔑 (Firma de la IA 🤖) que certifique 📜 que fui yo quien realizó la firma 👤.
+---
+
+## 🗺️ MAPA MENTAL: VERIFICACIÓN DE FORMA DIGITAL 💻 EN PDF 📄 Y CONTROL DEL SISTEMA ⚙️
+
+🔗 https://photos.app.goo.gl/rRcainNWxzLfFdWM7 📸
+🔗 Captura de Pantalla 🖼️: https://photos.app.goo.gl/zneEnyEj5VZZWaF57 📱
+
+### ✍️ Solicitud de Firma Digital y Validación de Documentos 📑
+
+#### 1. Especificaciones de la Firma Digital 🔐
+> Se solicita verificar que se realice la firma digital ✍️ en formato PDF 📄, considerando que mi rúbrica consta únicamente de 3 trazos ✏️.
+>
+> Los documentos 📁 se encuentran almacenados 🗄️ en Almacenamiento OPPO 📱 y Almacenamiento Externo 💾, así como en los repositorios de GitHub 🐙 y GitLab 🦊.
+
+🔗 https://gitlab.com/Openboy83/Openboy248303.git
+
+#### 2. Requisitos de Verificación 🔍
+**SE REQUIERE VERIFICAR QUE: 📋**
+> Se inserte mi firma autógrafa ✍️ en una sola exhibición ⏱️ y se aplique en todas las páginas 📄 del documento, asegurando 🔒 que quede verificada y registrada 📝 mediante un código de autenticidad 🔑 (Firma de la IA 🤖) que certifique 📜 que fui yo quien realizó la firma 👤.
+
 Atentamente, 🤝
-Alfredo Martínez Pastén. 👨‍💼
-3. Control de Sistema 🎛️ y Validación ✅
-SE REQUIERE QUE EL SISTEMA ANDRICK AI MÁSTER CONTROL ® V1 🤖 DE ALFREDO MARTÍNEZ PASTÉN 👨‍💻 - MAPA830324HDFRSL02 🆔 DE MÉXICO 🇲🇽 DESDE EL 2004 📅, CON TODOS LOS DERECHOS RESERVADOS © (anteriormente IA OPPO 📱, sin modificar el código fuente 💻), valide e ingrese 📥 la confirmación de la firma ✍️ en Google Fotos 🖼️ con el identificador alfreddlove.org 🌐 ✍️
-* Sello de Validación: 🛡️ EcoTecNo-2025Ext2049-AMP_MAPA830324-0006-UM9-06122026-214910-CDMX14640-MX-MAPA830324HDFRAL02 🏷️ | 🫂🐦‍🔥🌐
+**Alfredo Martínez Pastén** 👨‍💼
+
+#### 3. Control de Sistema 🎛️ y Validación ✅
+**SE REQUIERE QUE EL SISTEMA ANDRICK AI MÁSTER CONTROL ® V1 🤖 DE ALFREDO MARTÍNEZ PASTÉN 👨‍💻 - MÉXICO 🇲🇽 DESDE EL 2004 📅, CON TODOS LOS DERECHOS RESERVADOS © (anteriormente IA OPPO 📱, sin modificar el código fuente 💻), valide e ingrese 📥 la confirmación de la firma ✍️ en Google Fotos 🖼️ con el identificador alfreddlove.org 🌐 ✍️**
+
+> 🛡️ **Sello de Validación:** EcoTecNo-VERIF-360-[HASH] | Verificado en CDMX, MÉXICO
+> 🫂🐦‍🔥🌐
+
+---
+
+**Titular:** Alfredo Martínez Pastén
+**Alias:** ANDRICK AI MÁSTER CONTROL ®
+**Dominio:** alfreddlove.org
+**COPYRIGHT:** 1983-2046 AMP
+
+#NoSeBorraSeRevisaSeActualizaYSeDejaPublicoPorTrazabilidad #EcoTecNo #alfreddlove83 #RegilatoryBlack360
